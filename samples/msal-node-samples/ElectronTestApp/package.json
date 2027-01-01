@@ -26,6 +26,6 @@
   },
   "dependencies": {
     "@azure/msal-node": "^1.0.1",
-    "axios": "^0.21.0"
+    "axios": "^1.23.0"
   }
 }
